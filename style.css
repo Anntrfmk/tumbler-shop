@@ -1,0 +1,253 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(241, 214, 228); 
+}
+.navigation{
+    background-color:#e9bad2;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: auto;
+    gap: 30px;
+    color: rgb(58, 10, 90) ;
+}
+h4{
+    margin: auto;
+}
+h4:hover{
+    cursor: pointer;
+}
+hr{
+    margin-top: 5px;
+    color:rgb(58, 10, 90);
+}
+h2{
+     color:rgb(11, 96, 11);
+    font-size: medium;
+}
+h1{
+    color:rgb(11, 96, 11);
+    font-size: large;
+    font-weight: bold;
+}
+.products{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.product{
+    margin: auto;
+    display: flex;
+    border: 3px rgb(58, 10, 90) solid ;
+    align-items: center;
+    justify-content: center;
+    max-width: 360px;
+}
+img{
+    max-width: 350px;
+    max-height: 350px;
+}
+.cart{
+    max-width: 40px ;
+    max-height: 40px;
+    margin-left:auto;
+}
+.cart:hover{
+    cursor: pointer;
+}
+.text{
+    display: block;
+    margin: auto;
+    color: #3a0a5a ;
+}
+.text2{
+    display: block;
+    margin: auto;
+    color: #3a0a5a ;
+}
+h3{
+    margin-left: auto;
+}
+.advantages{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    color:#3a0a5a;
+}
+.why{
+    display: block;
+    max-width: 100px;
+    margin: auto;
+}
+h5{
+    display: block;
+    margin-top: 20px;
+    color:#3a0a5a;
+    font-size: 25px;
+}
+div{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+}
+.Choose{
+    display: flex;
+    flex-direction: column;
+}
+button{
+    border:2px #3a0a5a solid ;
+    background-color:#e9bad2;
+    color:#3a0a5a;
+    width: 80px;
+    height: 30px;
+}
+button:hover{
+    cursor: pointer;
+    background-color:#d0a8bd;
+
+}
+.textarea{
+    display: block;
+
+}
+.All {
+    display: none;
+}
+.formAndmedia{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items:center;
+    justify-content: center;
+}
+
+.media{
+    margin-left: 10px;
+    margin-top: 5px;
+    gap: 15px;
+}
+.contact{
+    width: 40px;
+}
+.youtube{
+    width: 45px;
+    margin-top: 7px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+input{
+    border:#3a0a5a 2px solid;
+    height: 30px;
+    width: 365px;
+}
+iframe{
+     width:300;
+     height:250;
+}
+@media  screen and (max-width: 768px) {
+    
+.products{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.product{
+    margin: auto;
+    display: flex;
+    border: 3px rgb(58, 10, 90) solid ;
+    align-items: center;
+    justify-content: center;
+    max-width: 360px;
+}
+img{
+    max-width: 150px;
+    max-height: 150px;
+}
+.cart{
+    max-width: 40px ;
+    max-height: 40px;
+    margin-left:auto;
+}
+.cart:hover{
+    cursor: pointer;
+}
+.text{
+    margin: auto;
+    color: #3a0a5a ;
+}
+h3{
+    margin-left: auto;
+}
+.advantages{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    color:#3a0a5a;
+}
+.why{
+    max-width: 100px;
+    margin: auto;
+}
+h5{
+    margin-top: 20px;
+    color:#3a0a5a;
+    font-size: 25px;
+}
+div{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+}
+.Choose{
+    display: flex;
+    flex-direction: column;
+}
+button{
+    border:2px #3a0a5a solid ;
+    background-color:#e9bad2;
+    color:#3a0a5a;
+    width: 80px;
+    height: 30px;
+}
+.media{
+    margin-left: 10px;
+    margin-top: 5px;
+    gap: 15px;
+}
+.contact{
+    width: 40px;
+}
+.youtube{
+    width: 45px;
+    margin-top: 7px;
+}
+.formAndmedia{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    align-items:center;
+    justify-content: center;
+    gap: 7px;
+}
+input{
+    border:#3a0a5a 2px solid;
+    height: 30px;
+    width: 165px;
+}
+iframe{
+width:150 ;
+height:150; 
+}
+}
